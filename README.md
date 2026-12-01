@@ -37,11 +37,15 @@ A collection of custom-built scripts for security automation and penetration tes
 - **Port Scanner:** Python-based multi-threaded port scanner.
 - **Terminal Utilities:** Custom terminal enhancements for security workflows.
 
-#### 📝 [PenTesting-Writeups](https://github.com/ZiadAbuHashima/portswigger-academy-notes)
-Detailed write-ups and reports from various penetration testing labs and security challenges.
-- **TryHackMe:** Write-ups for THM rooms.
-- **HackTheBox:** Write-ups for HTB machines.
-- **VulnHub:** Write-ups for VulnHub VMs.
+#### 📚 [PortSwigger Academy Notes](https://github.com/ZiadAbuHashima/portswigger-academy-notes)
+Technical study notes from the PortSwigger Web Security Academy, covering **31 web security topics**.
+- **Topics include:** API testing, GraphQL, JWT, NoSQL injection, HTTP Request Smuggling, and Race Conditions.
+- **Format:** concise notes on how each vulnerability works, how to test for it, and how to prevent it.
+
+#### 🛡️ [Web-Security-Reports](https://github.com/ZiadAbuHashima/Web-Security-Reports)
+Professional-style penetration testing reports on **9 web vulnerabilities**, tested in a local DVWA lab (low security).
+- **Covered:** SQL Injection, Reflected & Stored XSS, OS Command Injection, File Inclusion, Unrestricted File Upload, CSRF, Brute Force, and Broken Access Control / IDOR.
+- **Structure:** Summary, Technical Description, Evidence, Impact, Root Cause, Remediation, and Retest Criteria.
 
 ---
 
